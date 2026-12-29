@@ -1,0 +1,9 @@
+div{
+    background-color: pink;
+    display: inline;
+    /* display inilne sa div aik block element ke bjy inline elemnt ke trha hogya
+    or button asky samny agya nichy sa wo asl ka div pore jga nhe la rha jo wos erf utne jga la rha ha jitne chay bake sare khale haor hm na dekha by deault multiplr inline elemnt aik line ma askty ha asly button asgy agy aik line ma agy dono*/
+}
+button {
+    /* display: block;  dipplay blokc s aya hova button nichy aya or pore width lany lgya ha ya inline sa block elemnt bn gya ha */
+}
